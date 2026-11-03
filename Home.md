@@ -31,6 +31,7 @@
 ## C. UX Flow
 
 **Purpose:** Describe the user experience flow, including navigation and interactions within the app.
+<img width="1203" height="945" alt="Screenshot 2026-11-03 084212" src="https://github.com/user-attachments/assets/411623d9-e8d1-4cd9-803a-2cfdb3892fd3" />
 
 - **Wireframes:** Visual sketches of each app screen.
 - **App Screen Flow:** Flowchart showing the sequence of user interactions and transitions between screens.
