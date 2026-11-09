@@ -40,7 +40,7 @@ Progress Screen / Fitness statistics
 
 Trainer Dashboard / Client management and monitoring
 
-**## Backend Architecture**
+## **Backend Architecture**
 
 Firebase Authentication: Manages user identity and login sessions. (Implemented)
 
