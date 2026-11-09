@@ -1,9 +1,8 @@
 ## **Proposed Architecture Diagram**
 
 
-flowchart TD 
-
-    A[Envision Mobile App]
+    flowchart TD 
+          A[Envision Mobile App]
 
     A --> B[Flutter / FlutterFlow Frontend]
 
