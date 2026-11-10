@@ -1,4 +1,4 @@
-# D. Database Schema
+# Database Schema
 
 [← Return to Home](Home)
 
