@@ -1,4 +1,4 @@
-# E. Metrics
+# Metrics
 
 [← Return to Home](Home)
 
