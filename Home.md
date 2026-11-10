@@ -1,71 +1,59 @@
-# Project Documentation
+# Envision — Developer Documentation
 
-## A. Overview
+Welcome to the official developer documentation for **Envision**, a fitness coaching and tracking application developed for CSC-305 at the University of Rhode Island.
 
-- **Project Name: Envision**
-- **Purpose:** Connecting coaches with their clients, and combining many different workout applications into one. 
-- **Brief Description:** Users are able to select if they are a coach or client. Coaches are able to create workouts and workout schedules for their clients. Clients are able to log their workout and view their progress. 
-- **Main Features:** 
-*Clients*
--Create account and get connected with your coach fast
--view your progress
--Connect with your coach with ease
-*Coaches*
--Create account and get connected with your students fast. 
--View your students progress 
--Create custom workouts to send to your students 
+## About Envision
 
-- **Technologies Used:** Dart, FlutterFlow, Firestore, Firebase
+Envision is designed to simplify the relationship between fitness trainers and their clients by providing a centralized platform for personalized workout plans, nutrition tracking, and progress monitoring.
 
-***CONTINUE FROM HERE***
+Instead of managing multiple applications, spreadsheets, or documents, users can access their fitness information in one convenient application.
 
+### Project Goals
 
-## B. Architecture
+- Simplify access to personalized workout plans.
+- Allow users to record and monitor workout progress.
+- Provide nutrition and calorie tracking.
+- Help trainers manage clients and monitor adherence.
+- Improve the overall fitness tracking experience.
+- Support reliable access to important workout information.
 
-- **Architecture Diagram:** Visual representation of the system architecture, showing the interaction between different components.
-- **Frontend Architecture:** Overview of the frontend structure, major components, and libraries used.
-- **Backend Architecture:** Overview of the backend structure, including the server, database, and third-party services.
+## Wiki Navigation
 
+| Section | Description |
+|---|---|
+| [A. Project Overview](Project-Overview) | Project objectives, features, and technologies. |
+| [B. System Architecture](System-Architecture) | Frontend, backend, and system components. |
+| [C. UX Flow](UX-Flow) | Wireframes, screen navigation, and user interactions. |
+| [D. Database Schema](Database-Schema) | Firestore collections, documents, and data structures. |
+| [E. Metrics](Metrics) | HEART framework and analytics implementation. |
+| [F. API Documentation](API-Documentation) | API endpoints, request formats, and authentication. |
+| [G. Backend Services](Backend-Services) | Firebase services, security, analytics, and A/B testing. |
 
+## Project Information
 
-## C. UX Flow
+| Field | Details |
+|---|---|
+| Project Name | Envision |
+| Project Type | Fitness Coaching and Tracking Application |
+| Course | CSC-305 — Software Engineering |
+| Institution | University of Rhode Island |
+| Development Approach | Agile / Scrum |
+| Version | In Development |
 
-**Purpose:** Describe the user experience flow, including navigation and interactions within the app.
-<img width="1203" height="945" alt="Screenshot 2026-11-03 084212" src="https://github.com/user-attachments/assets/411623d9-e8d1-4cd9-803a-2cfdb3892fd3" />
+## Development Team
 
-- **Wireframes:** Visual sketches of each app screen.
-- **App Screen Flow:** Flowchart showing the sequence of user interactions and transitions between screens.
+Add your team members and their responsibilities here.
 
-## D. Database Schema
+| Team Member | Responsibility |
+|---|---|
+| Member 1 | Scrum Master |
+| Member 2 | Frontend Development |
+| Member 3 | Backend Development |
+| Member 4 | Database and Firebase |
+| Member 5 | Testing and Documentation |
 
-**Purpose:** Detail the structure of the Firestore database used in the app.
+## Documentation Status
 
-- **Database Diagram:** Visual representation of the collections and documents.
-- **Collections and Documents:** Description of each collection and the structure of its documents.
-- **Fields and Data Types:** Details of the fields within each document, including data types and relationships between collections.
-- **JSON Schema:** JSON Schema documentation following the 305Soft standard.
+This Wiki documents the architecture, features, and technical implementation of Envision.
 
-## E. Metrics
-
-- **Metrics Description:** Documentation of metrics using the HEART framework.
-- **Metrics Collection:** Documentation of how metrics are collected and stored (formerly `METRICS.md`).
-
-## F. API Documentation
-
-**Purpose:** Document the Web APIs and custom Cloud Functions used by the app, including endpoints, request methods, and data formats.
-
-- **API Endpoints:** List of API endpoints with descriptions of their purpose.
-- **Request and Response Formats:** Details of expected request and response formats, including headers, parameters, and body content. If JSON is used, provide the corresponding JSON Schema.
-- **Authentication:** Description of authentication mechanisms used (e.g., API keys and how they are managed).
-
-## G. Backend Services
-
-**Purpose:** Detail the configuration and usage of various services integrated into the app.
-
-- **Authentication:** Configuration and usage of authentication, including the authentication methods used (e.g., email/password, Google, Facebook), custom rules, and integrations.
-- **Cloud Functions:** Overview of Cloud Functions used, their triggers, code, code documentation, and deployment.
-- **Database Security:** Describe database security rules and explain how and where they are configured.
-- **Metrics/Analytics:** Describe how metrics are collected, referring to specific backend services (e.g., Firebase Analytics).
-- **A/B Testing:** Describe any A/B tests configured, including what is being tested and the metrics used to evaluate results.
-- **Remote Configuration:** If Firebase Remote Config is used, describe the configurations controlled by it and the circumstances in which a component would be updated.
-- **Other Services:** List and describe any additional services used (e.g., Firebase Cloud Messaging).
+Documentation should be updated as development progresses to reflect the application's current implementation.
