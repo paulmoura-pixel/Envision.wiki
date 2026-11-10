@@ -1,4 +1,4 @@
-# F. API Documentation
+API Documentation
 
 [← Return to Home](Home)
 
