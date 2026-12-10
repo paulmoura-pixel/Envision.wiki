@@ -46,11 +46,11 @@ Add your team members and their responsibilities here.
 
 | Team Member | Responsibility |
 |---|---|
-| Member 1 | Scrum Master |
-| Member 2 | Frontend Development |
-| Member 3 | Backend Development |
-| Member 4 | Database and Firebase |
-| Member 5 | Testing and Documentation |
+| Paul Moura | Scrum Master |
+| Dominic Baez | Frontend Development |
+| Isaac Gbaba | Backend Development |
+| Jonathan Conceicao | Database and Firebase |
+
 
 ## Documentation Status
 
