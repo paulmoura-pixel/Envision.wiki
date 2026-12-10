@@ -42,8 +42,6 @@ Instead of managing multiple applications, spreadsheets, or documents, users can
 
 ## Development Team
 
-Add your team members and their responsibilities here.
-
 | Team Member | Responsibility |
 |---|---|
 | Paul Moura | Scrum Master |
